@@ -1,0 +1,6 @@
+{
+  "name": "CityGuardian AI",
+  "description": "An Autonomous Civic Resolution Agent that analyzes, validates, prioritizes, merges duplicate citizen reports, and generates official complaints for local municipal authorities.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
